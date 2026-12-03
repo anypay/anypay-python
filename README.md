@@ -56,12 +56,12 @@ from anypayx import AnypayClient, is_event_type
 
 client = AnypayClient(access_token=os.environ.get("ANYPAY_ACCESS_TOKEN"))
 
-print(client.config.base_url)    # https://api.anypayx.com
+print(client.config.base_url)  # https://api.anypayx.com
 print(client.config.user_agent)  # anypay-python/0.0.0
-print(client.config)             # the token is redacted: access_token=<redacted>
+print(client.config)  # the token is redacted: access_token=<redacted>
 
 is_event_type("com.anypayx.invoice.paid.v1")  # True
-is_event_type("com.anypay.invoice.paid.v1")   # False: the namespace is com.anypayx
+is_event_type("com.anypay.invoice.paid.v1")  # False: the namespace is com.anypayx
 ```
 
 ### The planned surface
