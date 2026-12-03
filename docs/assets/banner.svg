@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360"
+     role="img" aria-labelledby="title desc">
+  <!--
+    Anypay README hero banner (v2, five-color triangle palette), SDK edition.
+    Repo: anypay-python. Accent: #F5C867.
+    Colors: #0077C0 #F5C867 #E9574F #8D5CA7 #069354 on #161616 (same as anypay-cli, anypay-go, anypay/.github).
+    Motion: 12 s loop, CSS only, still frame under prefers-reduced-motion.
+  -->
+  <title id="title">Anypay for Python: Anypay</title>
+  <desc id="desc">Python client for the Anypay API and CloudEvents. Python 3.10+, fully typed · PyPI package anypayx.</desc>
+
+  <defs>
+    <linearGradient id="apy-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#069354"/>
+      <stop offset="0.22" stop-color="#0077C0"/>
+      <stop offset="0.44" stop-color="#F5C867"/>
+      <stop offset="0.66" stop-color="#E9574F"/>
+      <stop offset="1" stop-color="#8D5CA7"/>
+    </linearGradient>
+    <radialGradient id="apy-orb" cx="80%" cy="45%" r="45%">
+      <stop offset="0" stop-color="#F5C867" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#0077C0" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#161616" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="apy-orb2" cx="10%" cy="50%" r="30%">
+      <stop offset="0" stop-color="#0077C0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#161616" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="apy-flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0077C0" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#F5C867" stop-opacity="1"/>
+      <stop offset="0.7" stop-color="#F5C867" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8D5CA7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="apy-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0077C0" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <clipPath id="apy-frame">
+      <rect x="0" y="0" width="1280" height="360" rx="16" ry="16"/>
+    </clipPath>
+    <clipPath id="apy-clip0"><rect class="apy-tw0" x="792" y="130" width="433" height="26"/></clipPath>
+    <clipPath id="apy-clip1"><rect class="apy-tw1" x="792" y="158" width="6" height="26"/></clipPath>
+    <clipPath id="apy-clip2"><rect class="apy-tw2" x="792" y="186" width="379" height="26"/></clipPath>
+    <clipPath id="apy-clip3"><rect class="apy-tw3" x="792" y="214" width="133" height="26"/></clipPath>
+    <clipPath id="apy-clip4"><rect class="apy-tw4" x="792" y="242" width="370" height="26"/></clipPath>
+    <clipPath id="apy-clip5"><rect class="apy-tw5" x="792" y="270" width="433" height="26"/></clipPath>
+    <style><![CDATA[
+      .apy-grid { animation: apy-pan 18s linear infinite; }
+      .apy-pulse { animation: apy-pulse 3.6s ease-in-out infinite; }
+      .apy-pulse-slow { animation: apy-pulse 5.5s ease-in-out infinite; }
+      .apy-dash { stroke-dasharray: 8 16; animation: apy-dash 2.8s linear infinite; }
+      .apy-dash-slow { stroke-dasharray: 4 18; animation: apy-dash 5.2s linear infinite; }
+      .apy-sheen { animation: apy-sheen 4.8s ease-in-out infinite; }
+      .apy-float { animation: apy-float 6s ease-in-out infinite; }
+      .apy-ring { animation: apy-ring 3.2s ease-out infinite; transform-origin: 110px 172px; }
+      .apy-badge { animation: apy-badge 2.8s ease-in-out infinite; }
+      .apy-cursor { animation: apy-blink 1.2s steps(1, end) infinite; }
+      .apy-code { animation: apy-codefade 12.0s ease-in-out infinite; }
+      .apy-tri1 { animation: apy-drift 9s ease-in-out infinite; }
+      .apy-tri2 { animation: apy-drift 11s ease-in-out -3s infinite; }
+      .apy-tri3 { animation: apy-drift 13s ease-in-out -6s infinite; }
+      .apy-tw0 { animation: apy-tw0 12.0s steps(47, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apy-tw0 { 0%, 0.0% { transform: scaleX(0); } 10.33%, 100% { transform: scaleX(1); } }
+      .apy-tw1 { animation: apy-tw1 12.0s steps(1, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apy-tw1 { 0%, 10.33% { transform: scaleX(0); } 20.67%, 100% { transform: scaleX(1); } }
+      .apy-tw2 { animation: apy-tw2 12.0s steps(41, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apy-tw2 { 0%, 20.67% { transform: scaleX(0); } 31.0%, 100% { transform: scaleX(1); } }
+      .apy-tw3 { animation: apy-tw3 12.0s steps(14, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apy-tw3 { 0%, 31.0% { transform: scaleX(0); } 41.33%, 100% { transform: scaleX(1); } }
+      .apy-tw4 { animation: apy-tw4 12.0s steps(40, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apy-tw4 { 0%, 41.33% { transform: scaleX(0); } 51.67%, 100% { transform: scaleX(1); } }
+      .apy-tw5 { animation: apy-tw5 12.0s steps(47, end) infinite; transform-box: fill-box; transform-origin: 0 0; }
+      @keyframes apy-tw5 { 0%, 51.67% { transform: scaleX(0); } 62.0%, 100% { transform: scaleX(1); } }
+      @keyframes apy-pan { from { transform: translate(0,0); } to { transform: translate(-40px,-40px); } }
+      @keyframes apy-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+      @keyframes apy-dash { to { stroke-dashoffset: -120; } }
+      @keyframes apy-sheen { 0% { transform: translateX(-60%); opacity: 0; } 20% { opacity: 0.55; } 50% { opacity: 0.15; } 100% { transform: translateX(180%); opacity: 0; } }
+      @keyframes apy-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes apy-ring { 0% { opacity: 0.55; transform: scale(0.85); } 100% { opacity: 0; transform: scale(1.55); } }
+      @keyframes apy-badge { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+      @keyframes apy-blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes apy-codefade { 0%, 92% { opacity: 1; } 97% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes apy-drift { 0%, 100% { transform: translate(0,0) rotate(0deg); } 50% { transform: translate(6px,-10px) rotate(4deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .apy-grid, .apy-pulse, .apy-pulse-slow, .apy-dash, .apy-dash-slow, .apy-sheen, .apy-float,
+        .apy-ring, .apy-badge, .apy-cursor, .apy-code, .apy-tri1, .apy-tri2, .apy-tri3,
+        .apy-tw0, .apy-tw1, .apy-tw2, .apy-tw3, .apy-tw4, .apy-tw5 {
+          animation: none !important; transform: none !important;
+        }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#apy-frame)">
+    <rect width="1280" height="360" fill="#161616"/>
+    <rect width="1280" height="360" fill="url(#apy-orb)"/>
+    <rect width="1280" height="360" fill="url(#apy-orb2)"/>
+    <g class="apy-grid">
+      <rect x="-40" y="-40" width="1360" height="440" fill="url(#apy-grid)"/>
+    </g>
+
+    <!-- Drifting triangle shards in the palette -->
+    <g opacity="0.22">
+      <path class="apy-tri1" d="M 640 40 L 676 58 L 650 84 Z" fill="#F5C867"/>
+      <path class="apy-tri2" d="M 700 300 L 742 318 L 712 336 Z" fill="#F5C867"/>
+      <path class="apy-tri3" d="M 560 300 L 584 286 L 590 318 Z" fill="#069354"/>
+    </g>
+
+    <rect x="1.5" y="1.5" width="1277" height="357" rx="14.5" ry="14.5" fill="none" stroke="#2E2E2E" stroke-width="2"/>
+    <rect x="8" y="8" width="1264" height="344" rx="10" ry="10" fill="none" stroke="#0077C0" stroke-opacity="0.28" stroke-width="1"/>
+    <g stroke-width="2" stroke-linecap="round" fill="none" opacity="0.95">
+      <path d="M24 48 V28 H44" stroke="#069354"/>
+      <path d="M1256 48 V28 H1236" stroke="#0077C0"/>
+      <path d="M24 312 V332 H44" stroke="#E9574F"/>
+      <path d="M1256 312 V332 H1236" stroke="#F5C867"/>
+    </g>
+
+    <g fill="none" stroke="url(#apy-flow)" stroke-width="1.5" opacity="0.7">
+      <path class="apy-dash" d="M184 314 C 360 318, 520 300, 740 300"/>
+      <path class="apy-dash-slow" d="M184 326 C 380 334, 540 318, 740 318"/>
+    </g>
+
+    <!-- Official five-triangle mark -->
+    <circle class="apy-ring" cx="110" cy="172" r="64" fill="none" stroke="#F5C867" stroke-width="1.5"/>
+    <circle class="apy-pulse-slow" cx="110" cy="172" r="58" fill="#F5C867" fill-opacity="0.06" stroke="#F5C867" stroke-opacity="0.30" stroke-width="1"/>
+    <g class="apy-float">
+      <g transform="translate(110 172) scale(0.60) translate(-86.25 -100.5)">
+      <path fill="#069354" d="M 50.5 11.0 L 67.0 21.0 L 43.0 45.0 Z"/>
+      <path fill="#0077C0" d="M 97.0 23.0 L 34.0 86.0 L 79.5 114.0 Z"/>
+      <path fill="#CEA012" d="M 124.0 47.0 L 114.0 135.0 L 99.0 150.0 Z"/>
+      <path fill="#F5C867" d="M 124.0 47.0 L 162.0 86.0 L 114.0 135.0 Z"/>
+      <path fill="#C74A43" d="M 10.5 113.0 L 97.0 151.5 L 82.0 166.5 Z"/>
+      <path fill="#E9574F" d="M 10.5 113.0 L 82.0 166.5 L 58.5 190.0 Z"/>
+      <path fill="#8D5CA7" d="M 153.0 127.0 L 114.0 166.0 L 141.5 183.0 Z"/>
+      </g>
+    </g>
+
+    <text x="184" y="150" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#F5C867">OFFICIAL SDK · PYTHON 3.10+</text>
+    <text x="184" y="198" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Anypay for Python</text>
+    <text x="184" y="234" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C8C8C8">Python client for the Anypay API and CloudEvents.</text>
+    <text x="184" y="258" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C8C8C8">Python 3.10+, fully typed · PyPI package anypayx.</text>
+    <text x="184" y="290" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.2" fill="#F5C867">BITCOIN &amp; STABLECOIN PAYMENTS FOR BUSINESS</text>
+
+    <!-- Category badge -->
+    <g transform="translate(1000 36)">
+      <rect x="0" y="0" width="240" height="36" rx="18" fill="#2E2E2E" stroke="#F5C867" stroke-width="1.5" class="apy-badge"/>
+      <circle class="apy-pulse" cx="22" cy="18" r="5" fill="#F5C867"/>
+      <text x="36" y="23" font-family="ui-sans-serif, system-ui, Inter, 'Public Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">SDK · PYTHON</text>
+    </g>
+
+    <!-- Code window: the placeholder client, typed out -->
+    <g transform="translate(0 0)">
+      <rect x="752" y="92" width="488" height="226" rx="12" fill="#101010" stroke="#2E2E2E" stroke-width="1.5"/>
+      <rect x="752" y="92" width="488" height="30" rx="12" fill="#1C1C1C"/>
+      <rect x="752" y="110" width="488" height="12" fill="#1C1C1C"/>
+      <circle cx="772" cy="107" r="5" fill="#E9574F"/>
+      <circle cx="790" cy="107" r="5" fill="#F5C867"/>
+      <circle cx="808" cy="107" r="5" fill="#069354"/>
+      <text x="1224" y="111" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7A7A7A" text-anchor="end">app.py</text>
+      <text x="772" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">1</text>
+      <text x="772" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">2</text>
+      <text x="772" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">3</text>
+      <text x="772" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">4</text>
+      <text x="772" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">5</text>
+      <text x="772" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#4A4A4A" text-anchor="end">6</text>
+      <g class="apy-code">
+      <text x="792" y="148" clip-path="url(#apy-clip0)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#8D5CA7">from </tspan><tspan fill="#0077C0">anypayx </tspan><tspan fill="#8D5CA7">import </tspan><tspan fill="#0077C0">AnypayClient</tspan><tspan fill="#E6E6E6">, </tspan><tspan fill="#069354">is_event_type</tspan></text>
+      <text x="792" y="176" clip-path="url(#apy-clip1)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"></text>
+      <text x="792" y="204" clip-path="url(#apy-clip2)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#E6E6E6">client = </tspan><tspan fill="#0077C0">AnypayClient</tspan><tspan fill="#E6E6E6">(access_token=token)</tspan></text>
+      <text x="792" y="232" clip-path="url(#apy-clip3)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#069354">is_event_type</tspan><tspan fill="#E6E6E6">(</tspan></text>
+      <text x="792" y="260" clip-path="url(#apy-clip4)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#F5C867">  "com.anypayx.invoice.paid.v1"</tspan><tspan fill="#E6E6E6">)  </tspan><tspan fill="#7A7A7A"># True</tspan></text>
+      <text x="792" y="288" clip-path="url(#apy-clip5)" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#7A7A7A"># invoices &amp; events: generated from anypay-spec</tspan></text>
+      </g>
+      <rect class="apy-cursor" x="1223" y="273" width="9" height="19" fill="#F5C867" opacity="0.9"/>
+    </g>
+
+    <rect x="0" y="348" width="1280" height="12" fill="url(#apy-bar)"/>
+    <rect class="apy-sheen" x="0" y="348" width="280" height="12" fill="#FFFFFF" fill-opacity="0.28"/>
+  </g>
+</svg>
